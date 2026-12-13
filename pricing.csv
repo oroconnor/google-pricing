@@ -488,3 +488,7 @@ E7E8-9529-8530,CodeMender Gemini 4 Neon Cyber Permissive Regional Text Input,0.0
 BFD3-E13D-95AB,Gemini Robotics ER 2 Streaming Text Output - Online Predictions,0.000010000,2026-12-08 17:35:06
 C828-8034-962D,Gemini Nano Banana 3 Global Text Input - Online Predictions,0.000001500,2026-12-08 17:35:06
 F0C6-D67D-4203,Gemini Nano Banana 3 Global Video Input - Online Predictions,0.000001500,2026-12-08 17:35:06
+4905-AB81-12ED,Gemini  Transcribe 1 Audio Input Count,0.000001250,2026-12-13 20:49:41
+70B9-7F50-5F8B,Gemini  Transcribe 1 Output Text Count,0.000007500,2026-12-13 20:49:41
+C2AC-296D-A635,Gemini Transcribe Live 1 Text Output Count,0.000015000,2026-12-13 20:49:42
+E4C8-9C3E-B3A4,Gemini Transcribe Live 1 Audio Input Count,0.000002500,2026-12-13 20:49:42
