@@ -502,3 +502,11 @@ CC33-26FE-7D3D,CodeMender Gemini 4 Argon Regional Text Output,0.000022000,2026-1
 D609-13D5-0820,CodeMender Gemini 3.8 Flash Regional Text Input,0.000001650,2026-12-16 01:50:59
 E013-C45D-78C5,CodeMender Gemini 3.8 Flash Cyber Regional Text Output,0.000008250,2026-12-16 01:50:59
 E7F6-30DF-DB3C,Gemini Decision 2 Regional Multimodal Input,0.000000110,2026-12-16 01:50:59
+16D4-C705-8421,Gemini Titanium Global Multimodal Input - Offpeak Predictions,0.000003000,2026-12-17 12:16:23
+256E-1E1A-4D90,Gemini Titanium Global Text Output - Offpeak Predictions,0.000015000,2026-12-17 12:16:23
+5D25-D9AE-84FE,Gemini Titanium Global Multimodal Input - Online Predictions,0.000006000,2026-12-17 12:16:23
+6F31-D213-CEC2,Gemini Titanium Global Text Output - Deferred Predictions,0.000015000,2026-12-17 12:16:23
+74F2-7324-043C,Gemini Titanium Global Text Output - Online Predictions,0.000030000,2026-12-17 12:16:23
+D3CA-80CF-12C9,Gemini Titanium Regional Multimodal Input - Online Predictions,0.000006600,2026-12-17 12:16:24
+D414-6730-4B93,Gemini Titanium Global Multimodal Input - Deferred Predictions,0.000003000,2026-12-17 12:16:24
+F45E-89FE-36B8,Gemini Titanium Regional Text Output - Online Predictions,0.000033000,2026-12-17 12:16:24
