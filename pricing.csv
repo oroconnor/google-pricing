@@ -510,3 +510,15 @@ E7F6-30DF-DB3C,Gemini Decision 2 Regional Multimodal Input,0.000000110,2026-12-1
 D3CA-80CF-12C9,Gemini Titanium Regional Multimodal Input - Online Predictions,0.000006600,2026-12-17 12:16:24
 D414-6730-4B93,Gemini Titanium Global Multimodal Input - Deferred Predictions,0.000003000,2026-12-17 12:16:24
 F45E-89FE-36B8,Gemini Titanium Regional Text Output - Online Predictions,0.000033000,2026-12-17 12:16:24
+0479-CDD9-C4D0,Gemini Helium Regional Text Output - Online Predictions,0.000008250,2026-12-18 11:55:04
+3650-9447-5765,Gemini Helium Global Multimodal Input - Deferred Predictions,0.000000750,2026-12-18 11:55:04
+3C30-DEF9-AEDE,CodeMender Gemini Helium Global Text Output,0.000007500,2026-12-18 11:55:04
+5019-88B0-C653,Gemini Helium Global Text Output - Offpeak Predictions,0.000003750,2026-12-18 11:55:04
+6992-F5EB-D426,Gemini Helium Global Multimodal Input - Online Predictions,0.000001500,2026-12-18 11:55:04
+74AF-20D3-CE1F,Gemini Helium Global Text Output - Online Predictions,0.000007500,2026-12-18 11:55:04
+7E7E-A7C9-B6C9,CodeMender Gemini Helium Global Text Input,0.000001500,2026-12-18 11:55:04
+B85F-BC22-065F,Gemini Helium Global Multimodal Input - Offpeak Predictions,0.000000750,2026-12-18 11:55:04
+E80C-5937-8706,Gemini Helium Global Text Output - Deferred Predictions,0.000003750,2026-12-18 11:55:05
+EACC-BB0D-72B2,CodeMender Gemini Helium Regional Text Output,0.000008250,2026-12-18 11:55:05
+F211-1308-75FA,CodeMender Gemini Helium Regional Text Input,0.000001650,2026-12-18 11:55:05
+F844-A6AA-D6DC,Gemini Helium Regional Multimodal Input - Online Predictions,0.000001650,2026-12-18 11:55:05
