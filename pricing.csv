@@ -522,3 +522,11 @@ E80C-5937-8706,Gemini Helium Global Text Output - Deferred Predictions,0.0000037
 EACC-BB0D-72B2,CodeMender Gemini Helium Regional Text Output,0.000008250,2026-12-18 11:55:05
 F211-1308-75FA,CodeMender Gemini Helium Regional Text Input,0.000001650,2026-12-18 11:55:05
 F844-A6AA-D6DC,Gemini Helium Regional Multimodal Input - Online Predictions,0.000001650,2026-12-18 11:55:05
+2755-9DEA-3C1A,Gemini Helium Cyber Permissive Global Text Output - Online Predictions,0.000007500,2026-12-23 13:00:31
+2A6F-251A-0B7E,Gemini Helium Cyber Permissive Regional Text Output - Online Predictions,0.000008250,2026-12-23 13:00:31
+2C04-8A30-AF46,Gemini Helium Cyber Permissive Global Multimodal Input - Deferred Predictions,0.000000750,2026-12-23 13:00:31
+678B-AC1B-2B33,Gemini Helium Cyber Permissive Global Multimodal Input - Online Predictions,0.000001500,2026-12-23 13:00:31
+71EF-F42B-CBC2,Gemini Helium Cyber Permissive Global Text Output - Offpeak Predictions,0.000003750,2026-12-23 13:00:31
+868C-0052-CA3E,Gemini Helium Cyber Permissive Regional Multimodal Input - Online Predictions,0.000001650,2026-12-23 13:00:31
+882C-370C-D415,Gemini Helium Cyber Permissive Global Text Output - Deferred Predictions,0.000003750,2026-12-23 13:00:31
+FDB6-4DA5-4C9C,Gemini Helium Cyber Permissive Global Multimodal Input - Offpeak Predictions,0.000000750,2026-12-23 13:00:33
